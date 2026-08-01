@@ -1,5 +1,7 @@
 # Subhajit Bepari - Portfolio
 
+**Live Demo:** [https://portfolio-indol-one-ifu4y4k6bz.vercel.app/](https://portfolio-indol-one-ifu4y4k6bz.vercel.app/)
+
 Personal portfolio website for Subhajit Bepari. 
 Built with React, Vite, and SCSS.
 
