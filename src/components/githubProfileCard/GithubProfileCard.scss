@@ -1,0 +1,105 @@
+@use "../../_globalColor";
+@use "../../skeuomorphism";
+
+.profile-image {
+  border-radius: 50%;
+  border: 0.5rem solid var(--bg-color);
+  margin-left: auto;
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  @include skeuomorphism.skeuo-up;
+  transition: all 0.3s ease-out;
+}
+
+.profile-image:hover {
+  transform: translateY(-5px);
+}
+
+.prof-title {
+  margin: 0;
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.location-div {
+  text-shadow: globalColor.$githubProfileCardLocationTS;
+}
+
+.opp-div {
+  padding-bottom: 1rem;
+}
+
+.row {
+  display: flex;
+}
+
+.main-content-profile {
+  flex: 80%;
+}
+
+.image-content-profile {
+  text-align: right;
+  flex: 20%;
+  max-width: 100%;
+  height: auto;
+}
+
+.bio-text {
+  line-height: 30px;
+  font-size: 22px;
+}
+
+.desc-prof {
+  line-height: 45px;
+  font-size: 19px;
+}
+
+.subTitle {
+  color: globalColor.$subTitle;
+}
+
+@media (max-width: 768px) {
+  .row {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .main-content-profile {
+    text-align: center;
+    order: 2;
+  }
+
+  .bio-text {
+    font-size: 16px;
+  }
+
+  .image-content-profile {
+    margin-left: auto;
+    margin-right: auto;
+    order: 1;
+  }
+
+  .desc-prof {
+    line-height: 30px;
+    font-size: 16px;
+  }
+
+  .profile-image {
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+  }
+
+  .profile-image:hover {
+    transform: translateY(-5px);
+  }
+
+  .prof-title {
+    padding-bottom: 1rem;
+    font-size: 32px;
+    text-align: center;
+  }
+}

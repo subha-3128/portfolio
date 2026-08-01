@@ -1,0 +1,43 @@
+@use "../../_globalColor";
+@use "../../skeuomorphism";
+
+.main-button {
+  @include skeuomorphism.skeuo-button;
+  color: globalColor.$skillsColor !important;
+  font-weight: 700;
+  width: max-content;
+  padding: 14px 28px;
+  margin-right: 24px;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+  margin-top: 20px;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  border: none;
+}
+.main-button:hover {
+  color: globalColor.$skillsColor;
+}
+.project-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.project-button > .main-button {
+  margin-right: 0 !important;
+}
+/* Media Query */
+@media (max-width: 768px) {
+  .main-button {
+    font-size: 0.938rem;
+    padding: 12px 18px;
+    margin-right: 0px;
+  }
+}
+@media (max-width: 320px) {
+  .main-button {
+    font-size: 0.75rem;
+  }
+}

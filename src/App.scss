@@ -1,0 +1,31 @@
+@use "globalColor";
+@use "skeuomorphism";
+
+.App {
+  text-align: center;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.App-logo {
+  height: 40vmin;
+}
+
+.App-header {
+  background-color: globalColor.$appHeaderBG;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(0.625rem + 2vmin);
+  color: globalColor.$textColorDark;
+}
+
+.App-link {
+  color: globalColor.$appLink;
+}
+
+.subTitle {
+  color: globalColor.$subTitle;
+}

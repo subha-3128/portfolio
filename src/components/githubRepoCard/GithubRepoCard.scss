@@ -1,0 +1,97 @@
+@use "../../_globalColor";
+@use "../../skeuomorphism";
+
+.repo-card-div {
+  color: globalColor.$githubRepoCardColor;
+  @include skeuomorphism.skeuo-up;
+  padding: 2rem;
+  cursor: pointer;
+  -webkit-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.repo-card-div:hover {
+  transform: translateY(-5px);
+  box-shadow: 15px 15px 25px var(--shadow-dark),
+             -15px -15px 25px var(--shadow-light);
+}
+
+.repo-stats {
+  display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+  font-size: 13px;
+  color: globalColor.$githubRepoCardRepoCardStatsColor;
+}
+
+.repo-left-stat {
+  -webkit-box-flex: 1;
+  flex-grow: 1;
+  display: flex;
+}
+
+.language-color {
+  width: 10px;
+  height: 10px;
+  background-color: globalColor.$githubRepoCardLanguageColorBG;
+  margin-right: 0.25rem;
+  border-radius: 100%;
+}
+
+.repo-left-stat span {
+  display: flex;
+  -webkit-box-align: center;
+  align-items: center;
+  margin-right: 0.75rem;
+}
+
+.repo-name-div {
+  display: flex;
+  align-items: center;
+}
+
+.repo-svg {
+  margin-right: 0.5rem;
+  min-width: 16px;
+}
+
+.repo-name {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: globalColor.$githubRepoCardRepoNameColor;
+  margin-bottom: 0.75rem;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  overflow: hidden;
+  margin: 0px;
+  height: 30px;
+}
+
+.repo-star-svg {
+  margin-right: 0.3rem;
+}
+
+.repo-description {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.dark-card-mode {
+  background-color: globalColor.$darkBackground;
+  color: globalColor.$textColorDark;
+}
+.dark-card-mode p {
+  color: globalColor.$textColorDark;
+}
+
+.dark-card-mode .repo-svg {
+  fill: globalColor.$textColorDark;
+}
+
+.dark-card-mode:hover {
+  box-shadow: 15px 15px 25px var(--shadow-dark),
+             -15px -15px 25px var(--shadow-light);
+}

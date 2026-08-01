@@ -1,0 +1,79 @@
+@use "../../_globalColor";
+@use "../../skeuomorphism";
+
+.card-image {
+  max-width: 100%;
+  height: auto;
+  width: 250px;
+}
+.card-title {
+  color: globalColor.$titleColor;
+  font-size: 1.375rem;
+  line-height: 24px;
+  font-weight: 700;
+  margin: 15px 0 0 0;
+}
+.card-subtitle {
+  color: globalColor.$cardSubtitle;
+  font-size: 1.063rem;
+  line-height: 1.5rem;
+}
+.certificate-card {
+  @include skeuomorphism.skeuo-up;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  -webkit-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+.certificate-detail-div {
+  text-align: center;
+}
+.certificate-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 15px 15px 25px var(--shadow-dark),
+             -15px -15px 25px var(--shadow-light);
+}
+.dark-mode.certificate-card:hover {
+  box-shadow: 15px 15px 25px var(--shadow-dark),
+             -15px -15px 25px var(--shadow-light);
+}
+.certificate-image-div {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.achievement-cards-div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem 1rem;
+}
+.certificate-card-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.certificate-card-footer span.certificate-tag {
+  background: globalColor.$buttonColor;
+  color: globalColor.$lightBackground3;
+  vertical-align: middle;
+  align-items: center;
+  border-radius: 4px;
+  display: inline-flex;
+  font-size: 0.75rem;
+  height: 2em;
+  justify-content: center;
+  white-space: nowrap;
+  line-height: 1.5;
+  margin: 0 0.5rem 0.5rem 0;
+  padding: 0 0.75em;
+  cursor: pointer;
+  transition: 0.2s ease-in;
+}
+span.certificate-tag:hover {
+  background: globalColor.$buttonHover;
+}

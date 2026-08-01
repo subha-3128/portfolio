@@ -1,0 +1,21 @@
+@use "../../_globalColor";
+@use "../../skeuomorphism";
+
+#topButton {
+  visibility: hidden;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  border: none;
+  outline: none;
+  @include skeuomorphism.skeuo-button;
+  color: globalColor.$skillsColor;
+  padding: 15px;
+  font-size: 25px;
+}
+
+#topButton:hover {
+  color: globalColor.$skillsColor;
+  transition: all ease-in-out 0.2s;
+}

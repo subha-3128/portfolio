@@ -1,0 +1,128 @@
+@use "../../_globalColor";
+@use "../../skeuomorphism";
+
+.experience-card, .experience-card-dark {
+  position: relative;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.experience-card, .experience-card-dark {
+  @include skeuomorphism.skeuo-up;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.experience-card:hover, .experience-card-dark:hover {
+  transform: translateY(-5px);
+  box-shadow: 15px 15px 25px var(--shadow-dark),
+             -15px -15px 25px var(--shadow-light);
+}
+
+.experience-card-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.experience-card-logo-container {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  overflow: hidden;
+  @include skeuomorphism.skeuo-down;
+  background-color: var(--bg-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.experience-card-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.experience-card-heading {
+  flex-grow: 1;
+}
+
+.experience-role {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: globalColor.$textColor;
+  margin: 0;
+  margin-bottom: 0.25rem;
+}
+
+.experience-company {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: globalColor.$textColor;
+  margin: 0;
+  opacity: 0.8;
+}
+
+.experience-card-date {
+  text-align: right;
+}
+
+.experience-date {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: globalColor.$textColor;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  background-color: rgba(108, 99, 255, 0.1);
+  border-radius: 20px;
+  color: #6C63FF;
+}
+
+.experience-card-body {
+  padding-left: calc(70px + 1.5rem); /* Align with the text, skipping logo */
+}
+
+.experience-desc {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin: 0 0 1rem 0;
+}
+
+.experience-desc-bullets {
+  padding-left: 1.5rem;
+  margin: 0;
+  
+  li {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+  }
+}
+
+.dark-mode-text {
+  color: globalColor.$textColorDark !important;
+}
+
+/* Media Query */
+@media (max-width: 768px) {
+  .experience-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .experience-card-date {
+    text-align: left;
+    margin-top: 0.5rem;
+  }
+  
+  .experience-card-body {
+    padding-left: 0; /* Remove indent on mobile */
+  }
+}
