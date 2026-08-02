@@ -30,11 +30,10 @@ if (USE_GITHUB_DATA === "true") {
     bio
     avatarUrl
     location
-    pinnedItems(first: 6, types: [REPOSITORY]) {
+    pinnedItems: repositories(first: 6, orderBy: {field: STARGAZERS, direction: DESC}, isFork: false) {
       totalCount
       edges {
           node {
-            ... on Repository {
               name
               description
               forkCount
@@ -48,7 +47,6 @@ if (USE_GITHUB_DATA === "true") {
                 name
                 color
               }
-            }
           }
         }
       }
