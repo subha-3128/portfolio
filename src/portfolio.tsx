@@ -24,7 +24,7 @@ const greeting = {
   subTitle: emoji(
     "Aspiring Software Engineer pursuing a B.Tech in Computer Science and Engineering at SRM Institute of Science and Technology. I enjoy building scalable applications and AI-driven solutions using Python, React.js, FastAPI, TensorFlow, and cloud technologies. With hands-on project experience in deep learning, I am eager to learn, collaborate, and contribute to innovative software products."
   ),
-  resumeLink: "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing",
+  resumeLink: "https://drive.google.com/file/d/1GWTxvEs0v8_3FKUxzyieQS6EEhhpvFwY/view?usp=sharing",
   displayGreeting: true
 };
 
