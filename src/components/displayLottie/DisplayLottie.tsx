@@ -2,7 +2,11 @@ import React, {Component, Suspense} from "react";
 import Lottie from "lottie-react";
 import Loading from "../../containers/loading/Loading";
 
-export default class DisplayLottie extends Component {
+interface DisplayLottieProps {
+  animationData: any;
+}
+
+export default class DisplayLottie extends Component<DisplayLottieProps> {
   render() {
     const animationData = this.props.animationData;
     const defaultOptions = {
