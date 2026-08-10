@@ -4,6 +4,7 @@ import srmLogo from "./assets/images/srm.png";
 import sclLogo from "./assets/images/scl.png";
 import eyLogo from "./assets/images/EY.png";
 import kidneyStoneLogo from "./assets/images/kidney.stonedetection.png";
+import gapLensLogo from "./assets/images/GapLens-AI.png";
 import voiceLogo from "./assets/images/voice.png";
 import awsLogo from "./assets/images/Amazon.svg";
 import sapLogo from "./assets/images/SAP-Logo.svg";
@@ -99,7 +100,7 @@ const techStack = {
 };
 
 const workExperiences = {
-  display: true,
+  display: false,
   experience: [
     {
       role: "Software Engineering Intern",
@@ -130,6 +131,14 @@ const bigProjects = {
       projectDesc: "Developed an AI-powered medical imaging system that detects kidney stones from ultrasound scans using an ensemble of EfficientNet and ResNet50 models. Integrated Grad-CAM explainability to make predictions interpretable and automated PDF report generation for end-to-end clinical workflow.",
       footerLink: [
         { name: "Visit Website", url: "https://kidney-stone-ai.vercel.app/" }
+      ]
+    },
+    {
+      image: gapLensLogo,
+      projectName: "GapLens-AI",
+      projectDesc: "Built an AI-powered resume-to-JD gap analysis platform using Hybrid RAG with BM25 and dense vector search to identify skill gaps with grounded evidence. Integrated ATS compatibility auditing and LaTeX resume optimization to generate actionable, evidence-based recommendations while reducing AI hallucinations.",
+      footerLink: [
+        { name: "GitHub", url: "https://github.com/subha-3128/GapLens-AI.git" }
       ]
     },
     {
